@@ -1,0 +1,7 @@
+Welcome to the RT-Thread-on-Allwinner-D1H wiki!
+- [D1-1. Introduction](https://github.com/ylyamin/RT-Thread-on-Allwinner-D1H/documentation/D1_1_introduction.md) - Motivation and intention.
+- [D1-2. Boot process](https://github.com/ylyamin/RT-Thread-on-Allwinner-D1H/documentation/D1_2_boot_process.md) - Existing Allwinner D1H bootloaders best practice in example with booting Linux and RT-Thread, also JTAG and GDB.
+- [D1-3. RT-Thread overview and Build](https://github.com/ylyamin/RT-Thread-on-Allwinner-D1H/documentation/D1_3_rtt_overview_and_build.md) - Overview of RT-Thread structure and libraries. Compile RT-Thread for Allwinner D1H platform.
+- [D1-4. Makefile and Hardware changes](https://github.com/ylyamin/RT-Thread-on-Allwinner-D1H/documentation/D1_4_make_and_hw.md) - My repository structure, Makefile and Hardware changes was needed to be done.
+- [D1-5. LCD Display driver](https://github.com/ylyamin/RT-Thread-on-Allwinner-D1H/documentation/D1_5_lcd_driver.md) - Display driver for [ClockworkPi DevTerm R-01](https://www.clockworkpi.com/home-devterm), [uConsole R-01](https://www.clockworkpi.com/uconsole) and [Sipeed Lichee RV](https://wiki.sipeed.com/hardware/en/lichee/RV/Dock.html).
+- [D1-6. USB Keyboard](https://github.com/ylyamin/RT-Thread-on-Allwinner-D1H/documentation/D1_6_usb_keyboard.md) - USB Keyboard driver for ClockworkPi DevTerm, still not work.
